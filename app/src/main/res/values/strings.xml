@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">human01 router</string>
+    <string name="service_channel_name">Proxy service</string>
+    <string name="service_running">Sharing bandwidth with the human01 network</string>
+    <string name="service_paused">Paused — not sharing</string>
+</resources>

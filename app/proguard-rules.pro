@@ -1,0 +1,5 @@
+-keep class org.bouncycastle.** { *; }
+-keep class net.schmizz.sshj.** { *; }
+-dontwarn org.bouncycastle.**
+-dontwarn net.schmizz.sshj.**
+-dontwarn org.slf4j.**
