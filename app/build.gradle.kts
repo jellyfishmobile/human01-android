@@ -51,7 +51,14 @@ android {
                 "META-INF/io.netty.versions.properties",
                 "META-INF/DEPENDENCIES",
                 "META-INF/LICENSE*",
-                "META-INF/NOTICE*"
+                "META-INF/NOTICE*",
+                "META-INF/versions/**",
+                "META-INF/*.SF",
+                "META-INF/*.DSA",
+                "META-INF/*.RSA",
+                "META-INF/BCKEY.*",
+                "META-INF/BC1024KE.*",
+                "META-INF/BC2048KE.*"
             )
         }
     }
